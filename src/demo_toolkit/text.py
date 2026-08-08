@@ -4,7 +4,7 @@
 def normalize_username(value: str) -> str:
     """Return a username in its canonical lowercase representation."""
 
-    return value.lower()
+    return value.strip().lower()
 
 
 def title_case(value: str) -> str:
