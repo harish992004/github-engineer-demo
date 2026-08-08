@@ -11,3 +11,7 @@ def title_case(value: str) -> str:
     """Capitalize words while collapsing repeated whitespace."""
 
     return " ".join(part.capitalize() for part in value.split())
+
+def slugify(value: str) -> str:
+    """Convert a string into a URL-friendly slug."""
+    return "-".join(value.strip().lower().split())
